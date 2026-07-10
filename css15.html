@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giao diện Khoa Công nghệ thông tin</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        /* Container chính */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header-banner {
+            background-color: #1a356e;
+            color: #ffffff;
+            padding: 30px;
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            min-height: 250px;
+        }
+        .left-content {
+            width: 55%;
+        }
+
+        .left-content h2 {
+            font-size: 18px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .left-content p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #d1d9ea;
+        }
+        .nav-menu {
+            width: 45%;
+        }
+        .menu-list {
+            list-style: none;
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+        }
+        .menu-item {
+            position: relative;
+        }
+        .menu-link {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 5px 0;
+            display: block;
+            transition: color 0.3s;
+        }
+        .menu-item.active > .menu-link {
+            color: #ff6600;
+        }
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #fdfdfd;
+            min-width: 240px;
+            list-style: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            margin-top: 10px;
+            z-index: 100;
+        }
+        .dropdown-item {
+            border-bottom: 1px dashed #ccc;
+        }
+        .dropdown-item:last-child {
+            border-bottom: none;
+        }
+        .dropdown-link {
+            display: block;
+            padding: 15px 20px;
+            color: #333333;
+            text-decoration: none;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .dropdown-link:hover {
+            background-color: #f0f0f0;
+            color: #1a356e;
+        }
+        .bottom-content {
+            background-color: #ffffff;
+            padding: 40px;
+            display: flex;
+            gap: 30px;
+        }
+        .image-box {
+            width: 30%;
+        }
+        .image-box img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border: 1px solid #ddd;
+        }
+        .text-box {
+            width: 70%;
+            padding-top: 10px;
+        }
+        .text-box h1 {
+            font-size: 32px;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+        .text-box p {
+            font-style: italic;
+            color: #555;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-banner">
+            <div class="left-content">
+                <h2>Khoa Công nghệ thông tin</h2>
+                <p>Là khả năng ứng dụng linh hoạt, sáng tạo các kiến thức vào thực tế, vững tin bắt đầu sự nghiệp và kiến tạo tương lai của chính mình!</p>
+                <p>Để được tư vấn và giải đáp các thắc mắc hoàn toàn miễn phí, bạn vui lòng điền đầy đủ thông tin cá nhân vào bảng đăng ký tuyển sinh trực tuyến dưới đây. Chúng tôi sẽ chủ động liên hệ lại với bạn trong vòng 24h kể từ khi nhận được thông tin đăng ký.</p>
+            </div>
+            <nav class="nav-menu">
+                <ul class="menu-list">
+                    <li class="menu-item active">
+                        <a href="#" class="menu-link">Giới thiệu</a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-item"><a href="#" class="dropdown-link">Giới thiệu chung</a></li>
+                            <li class="dropdown-item"><a href="#" class="dropdown-link">Đội ngũ cán bộ, giảng viên</a></li>
+                            <li class="dropdown-item"><a href="#" class="dropdown-link">Cơ sở vật chất</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item"><a href="#" class="menu-link">Tuyển sinh</a></li>
+                    <li class="menu-item"><a href="#" class="menu-link">Tin tức</a></li>
+                    <li class="menu-item"><a href="#" class="menu-link">Đào tạo</a></li>
+                    <li class="menu-item"><a href="#" class="menu-link">Nghiên cứu</a></li>
+                    <li class="menu-item"><a href="#" class="menu-link">Hợp tác</a></li>
+                </ul>
+            </nav>
+
+        </div>
+        <div class="bottom-content">
+            <div class="image-box">
+                <img src="anh1.jpg" alt="Hình ảnh minh họa kệ sách">
+            </div>
+            <div class="text-box">
+                <h1>THÔNG TIN ĐĂNG KÝ</h1>
+                <p>Lưu ý: Những mục đánh dấu (*) là thông tin bắt buộc phải điền.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
